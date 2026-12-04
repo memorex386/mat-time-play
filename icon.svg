@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#16284a"/>
+  <circle cx="256" cy="256" r="196" fill="#2f5896"/>
+  <circle cx="256" cy="256" r="196" fill="none" stroke="#f4f1e6" stroke-width="14"/>
+  <rect x="196" y="238" width="120" height="36" fill="none" stroke="#f4f1e6" stroke-width="7"/>
+  <line x1="196" y1="234.500" x2="196" y2="277.500" stroke="#2fbf5a" stroke-width="9"/>
+  <line x1="316" y1="234.500" x2="316" y2="277.500" stroke="#e2362c" stroke-width="9"/>
+  <text x="256" y="196" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="900" font-size="76" fill="#f4f1e6" letter-spacing="2">MAT</text>
+  <text x="256" y="372" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="900" font-size="76" fill="#f4f1e6" letter-spacing="2">TIME</text>
+</svg>
